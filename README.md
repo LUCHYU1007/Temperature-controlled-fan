@@ -1,6 +1,6 @@
 # 智能温控风扇系统的 PCB 设计
 
-2025.12 Proteus 功能仿真 + 嘉立创 EDA 原理图/PCB 设计
+2025.12 嘉立创 EDA 原理图/PCB 设计
 
 以 STC89C52 单片机为核心的闭环温控风扇硬件设计：DS18B20 采集温度，四位数码管动态显示温度/阈值/状态，按键设定阈值，L298N 驱动直流风扇实现 PWM 调速；完成从方案论证、电路原理图到双层 PCB 布局布线、DRC 检查的全过程。
 
@@ -30,14 +30,11 @@
 ```
 hardware/
   smart_temp_fan.eprj      嘉立创 EDA 专业版工程（SQLite 工程文件，含原理图 P1 与 PCB1 双层版图）
-simulation/
-  fan_control_sim.pdsprj   Proteus 8 仿真工程（STC89C52 + DS18B20 + 四位数码管 + 按键 + 虚拟终端）
 ```
 
 ## 打开方式
 
-1. **原理图 / PCB**：嘉立创 EDA 专业版 → 文件 → 打开工程 → 选择 `hardware/smart_temp_fan.eprj`（注意：这是专业版 `.eprj` 格式，标准版打不开）。其中 `P1` 为原理图，`PCB1` 为两层 PCB。
-2. **功能仿真**：Proteus 8 打开 `simulation/fan_control_sim.pdsprj` 运行；仿真中可用虚拟终端观察串口输出/模拟温度变化。
+- **原理图 / PCB**：嘉立创 EDA 专业版 → 文件 → 打开工程 → 选择 `hardware/smart_temp_fan.eprj`（注意：这是专业版 `.eprj` 格式，标准版打不开）。其中 `P1` 为原理图，`PCB1` 为两层 PCB。
 
 ## 说明与边界
 
